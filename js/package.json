@@ -21,6 +21,6 @@
   "repository": { "type": "git", "url": "git+https://github.com/terma-heritage/terma-wylie.git", "directory": "js" },
   "bugs": "https://github.com/terma-heritage/terma-wylie/issues",
   "homepage": "https://github.com/terma-heritage/terma-wylie#readme",
-  "author": "Thupten Chakrishar, Terma Heritage Foundation",
+  "author": "Terma Heritage Foundation",
   "license": "Apache-2.0"
 }

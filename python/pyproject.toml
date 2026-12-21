@@ -9,7 +9,7 @@ description = "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, paste
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Thupten Chakrishar, Terma Heritage Foundation" }]
+authors = [{ name = "Terma Heritage Foundation" }]
 dependencies = ["pyewts>=0.2"]
 keywords = ["tibetan", "wylie", "ewts", "transliteration", "unicode"]
 classifiers = [
