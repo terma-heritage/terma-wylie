@@ -1,0 +1,26 @@
+{
+  "name": "terma-wylie",
+  "version": "0.1.0",
+  "description": "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "bin": { "terma-wylie": "./bin/terma-wylie.mjs" },
+  "files": ["src", "bin", "README.md", "LICENSE", "NOTICE"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["tibetan", "wylie", "ewts", "transliteration", "unicode", "bod"],
+  "repository": { "type": "git", "url": "git+https://github.com/terma-heritage/terma-wylie.git", "directory": "js" },
+  "bugs": "https://github.com/terma-heritage/terma-wylie/issues",
+  "homepage": "https://github.com/terma-heritage/terma-wylie#readme",
+  "author": "Thupten Chakrishar, Terma Heritage Foundation",
+  "license": "Apache-2.0"
+}

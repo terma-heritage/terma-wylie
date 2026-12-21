@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terma-wylie"
+version = "0.1.0"
+description = "Tibetan script <-> Wylie (EWTS) for real text: mixed Wylie, pasted Tibetan and English, round trips that come back unchanged."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Thupten Chakrishar, Terma Heritage Foundation" }]
+dependencies = ["pyewts>=0.2"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+keywords = ["tibetan", "wylie", "ewts", "transliteration", "unicode"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Natural Language :: Tibetan",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/terma-heritage/terma-wylie"
+Issues = "https://github.com/terma-heritage/terma-wylie/issues"
+
+[project.scripts]
+terma-wylie = "terma_wylie.__main__:main"
+
+[tool.setuptools]
+packages = ["terma_wylie"]

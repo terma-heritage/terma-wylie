@@ -1,0 +1,20 @@
+Terma Wylie
+Copyright 2026 Thupten Chakrishar, Terma Heritage Foundation
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software developed by others:
+
+1. js/src/vendor/EwtsConverter.mjs
+   tibetan-ewts-converter 2.0.0, https://github.com/rogerespel/ewts-js
+   Copyright (C) 2010-2025 Roger Espel Llima
+   Licensed under the Apache License, Version 2.0. Included unmodified.
+   Based on the Perl module Lingua::BO::Wylie by the same author, with enhancements ported from the Java
+   ewts-converter of the Buddhist Digital Resource Center, https://github.com/buda-base/ewts-converter
+
+2. The Python package depends on (does not include) pyewts, https://github.com/Esukhia/pyewts
+   by the Esukhia development team, licensed under the Apache License, Version 2.0 (its package metadata and
+   source header). Its source carries: Copyright (C) 2010 Roger Espel Llima; Copyright (c) 2011-2017
+   Buddhist Digital Resource Center (BDRC). It is adapted from BDRC's Java ewts-converter.
+
+The Extended Wylie Transliteration Scheme (EWTS) is defined by the Tibetan and Himalayan Library (THL).
