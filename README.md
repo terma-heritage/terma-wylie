@@ -76,7 +76,7 @@ offsets), `analyze` and `toWylieMixed`; in Python by passing a list, `convert_mi
 
 ## Tests
 
-JavaScript needs Node 20 or later; Python needs 3.9 or later.
+JavaScript needs Node 20 or later; Python needs 3.10 or later.
 
 
 ```
@@ -106,4 +106,4 @@ See [NOTICE](NOTICE) for the licence notices.
 
 ## Licence
 
-Apache-2.0. Made by Thupten Chakrishar and the team at Terma Heritage Foundation.
+Apache-2.0. Made by Terma Heritage Foundation.
