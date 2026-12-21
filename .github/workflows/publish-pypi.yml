@@ -1,0 +1,26 @@
+name: publish-pypi
+
+# Publishes the Python package to PyPI when a version tag (v0.1.0, ...) is pushed.
+# Uses PyPI trusted publishing: no token is stored anywhere.
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  pypi:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install build './python[test]'
+      - run: python -m pytest python/tests
+      - run: python -m build python
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: python/dist
